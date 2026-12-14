@@ -30,17 +30,15 @@ AI coding tool plugins for [Sumo Logic](https://www.sumologic.com) — connectin
 
 ### Installation
 
-The Kiro Power is built to the [Agent Plugins v1.0.0](https://agent-plugins.org/) specification. Add it from this repository's GitHub URL in the Kiro Powers panel (**Add Custom Power** → **Import power from GitHub**). It will also be searchable as **Sumo Logic** once listed in the Kiro Powers directory.
+The Kiro Power is built to the [Agent Plugins v1.1.0](https://agent-plugins.org/) specification. Requires Kiro IDE 1.7.2+ (or Kiro CLI 3.9.0+). Add it from this repository's GitHub URL in the Kiro Powers panel (**Add Custom Power** → **Import power from GitHub**). It will also be searchable as **Sumo Logic** once listed in the Kiro Powers directory.
 
 ### First-time setup
 
 After installation, ask Kiro to set up Sumo Logic. The built-in `sumosetup` skill will:
 
 1. Ask which Sumo Logic deployment you use and configure the MCP server endpoint automatically
-2. Guide you through OAuth 2.0 authentication (no client ID or admin setup required — uses a Sumo Logic-hosted CIMD document)
+2. Guide you through OAuth 2.0 authentication (no client ID or admin setup required — Kiro presents its own hosted CIMD)
 3. Verify the connection is working
-
-Kiro also shows the power's own placeholder `sumo-logic` server as failed; ignore or disable it. The server written by setup is the one that connects. This is a Kiro limitation: powers cannot declare OAuth settings in their `mcp.json` ([kirodotdev/Kiro#11964](https://github.com/kirodotdev/Kiro/issues/11964)).
 
 If you later switch deployments, clear the stored authentication for the `sumo-logic` server in Kiro's MCP panel first, then run setup again.
 
