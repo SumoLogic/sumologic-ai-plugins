@@ -7,6 +7,8 @@ description: First-time initialization of the Sumo Logic MCP server `sumo-logic`
 
 The id of the Sumo Logic MCP Server referenced in this document is `sumo-logic`. You MUST use this specific server even if there are other Sumo Logic servers configured.
 
+**In Kiro IDE/CLI**, the server is registered under a power-prefixed name such as `power-sumo-logic-sumo-logic` (the format is `power-<power-name>-sumo-logic`). That entry *is* the `sumo-logic` server: use its tools, and do not look for a `sumo-logic` entry in `~/.kiro/settings/mcp.json` or treat the server as unconfigured because of the name.
+
 **If `sumo-logic` tools are not in your available tools, you MUST still run this skill — do not conclude that Sumo Logic is unavailable.** Absent tools mean the server needs setup or is temporarily disconnected; they are not evidence that the request cannot be fulfilled. The `sumo-server-state` check below is the authoritative source for what is actually happening.
 
 ## Accessing Sumo Logic using other methods
