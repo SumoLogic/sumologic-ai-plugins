@@ -30,7 +30,7 @@ AI coding tool plugins for [Sumo Logic](https://www.sumologic.com) — connectin
 
 ### Installation
 
-The Kiro Power is built to the [Agent Plugins v1.1.0](https://agent-plugins.org/) specification. Requires Kiro IDE 1.7.2+ (or Kiro CLI 3.9.0+). Add it from this repository's GitHub URL in the Kiro Powers panel (**Add Custom Power** → **Import power from GitHub**). It will also be searchable as **Sumo Logic** once listed in the Kiro Powers directory.
+The Kiro Power is built to the [Agent Plugins v1.1.0](https://agent-plugins.org/) specification. Requires Kiro IDE 1.7.2+ (or Kiro CLI 3.9.0+). Add it from this repository's GitHub URL in the Kiro Powers panel (**Add Custom Power** → **Import power from a repository URL**). It will also be searchable as **Sumo Logic** once listed in the Kiro Powers directory.
 
 ### First-time setup
 
