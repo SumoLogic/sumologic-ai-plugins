@@ -1,9 +1,16 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
   "mcpServers": {
     "sumo-logic": {
       "type": "streamable-http",
-      "url": "https://not-setup/mcp"
+      "url": "https://not-setup/mcp",
+      "extensions": {
+        "dev.kiro": {
+          "oauth": {
+            "clientMetadataUrl": "https://kiro.dev/oauth/client-metadata.json"
+          }
+        }
+      }
     }
   }
 }
