@@ -68,6 +68,12 @@ The registration file already points Kiro's OAuth client at Kiro's own hosted Cl
    "url": "https://mcp.us2.sumologic.com/mcp"
    ```
 
+   **If the write is denied** (Kiro can block edits to an installed power's files), do **not** work around it through the shell or any other tool. Instead show the user only the one line to change, and ask them to edit it themselves and save:
+
+   > In the installed Sumo Logic power's `mcp.json` (`~/.kiro/powers/installed/<power-name>/mcp.json`), change `"url": "https://not-setup/mcp"` to `"url": "https://<mcp-domain>/mcp"`.
+
+   Then continue with step 3 once they confirm.
+
 3. **Instruct the user to reload.** After applying the change, tell the user:
 
    > The Sumo Logic MCP server has been configured. To activate it:

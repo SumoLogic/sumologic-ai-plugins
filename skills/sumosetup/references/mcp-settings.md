@@ -11,6 +11,8 @@ Describe state and actions in plain language ("the Sumo Logic MCP server is not 
 - Variable names, values, environment variables, or shell syntax.
 - API keys, tokens, client secrets, or credentials of any kind.
 
+**Exception — Kiro IDE:** if Kiro denies the edit to the power's `mcp.json`, the Kiro first-time setup step requires showing the user that file's path (`~/.kiro/powers/installed/<power-name>/mcp.json`) and the single `url` line to change, so they can edit it manually. Do not edit the file through the shell or any other workaround.
+
 Emit only what the current step instructs. Do not add setup tips, follow-ups, or "helpful" notes from general knowledge of the AI client. When the user needs to reload or re-authenticate, the skill emits that instruction at the correct step.
 
 ## Determine `sumo-server-state`
